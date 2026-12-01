@@ -1418,7 +1418,12 @@ button{font:inherit;color:inherit;cursor:pointer}
       tip: '잘 써먹는 건 "활용"이에요. "화룡"이 아니에요.' }
   ];
 
+  var WEEK_SCOPE = 'words10to18-20261201';
+  var WEEK_QUIZ = [{"prompt":"시끄러우면 손가락으로 귀를 (___)라.","opts":["막아","맑아"],"answer":0,"tip":"10번 · 막다: 놓거나 가려 서로 통하지 못하게 해요."},{"prompt":"나무를 많이 심으면 공기가 (___)진다.","opts":["맑아","막아"],"answer":0,"tip":"10번 · 맑다: 깨끗하여 속이 환히 보여요."},{"prompt":"아빠는 바빠서 (___) 오시기로 했어.","opts":["이따가","있다가"],"answer":0,"tip":"11번 · 이따가: 시간이 조금 지난 뒤에, 잠시 후에."},{"prompt":"여기에 가만히 앉아 (___) 엄마가 오시면 함께 가야지.","opts":["있다가","이따가"],"answer":0,"tip":"11번 · 있다가: 한 장소에서 떠나지 않고 머물다가."},{"prompt":"아빠는 매일 아침 와이셔츠를 (___) 입고 출근하신다.","opts":["다려","달여"],"answer":0,"tip":"12번 · 다리다: 옷이나 천의 주름이나 구김을 펴요."},{"prompt":"엄마는 주말이면 우리 가족이 먹을 한약을 (___).","opts":["달이신다","다리신다"],"answer":0,"tip":"12번 · 달이다: 약재에 물을 부어 끓여 진하게 만들어요."},{"prompt":"운동회 달리기에서 열심히 (___) 2등을 했다.","opts":["달려서","달여서"],"answer":0,"tip":"12번 · 달리다: 빠르게 뛰어가요."},{"prompt":"오래 앉아 있었더니 다리가 (___).","opts":["저려요","절여요"],"answer":0,"tip":"13번 · 저리다: 몸이 오래 눌려 감각이 둔하고 찌릿해요."},{"prompt":"배추를 소금에 (___) 후 양념을 골고루 묻혀 김치를 만듭니다.","opts":["절인","저린"],"answer":0,"tip":"13번 · 절이다: 소금이나 식초, 설탕에 담가 간이 배게 해요."},{"prompt":"1시간이 넘게 갈비찜을 (___) 있어요.","opts":["조리고","졸이고"],"answer":0,"tip":"14번 · 조리다: 양념한 음식을 바짝 끓여 양념이 배게 해요."},{"prompt":"김치찌개가 싱거우니 오래 끓여서 물을 (___)겠구나.","opts":["졸이","조리"],"answer":0,"tip":"14번 · 졸이다: 가열하여 물을 적어지게 해요. 마음을 졸일 때도 써요."},{"prompt":"밤늦도록 깨어 있으면 (___) 게 당연해.","opts":["졸린","졸인"],"answer":0,"tip":"14번 · 졸리다: 자고 싶은 느낌이 들어요."},{"prompt":"나는 밥을 너무 (___) 먹어서 맨날 꼴찌다.","opts":["느리게","늘이게"],"answer":0,"tip":"15번 · 느리다: 움직임이나 진행 속도가 빠르지 않아요."},{"prompt":"고무줄을 길게 (___) 양쪽 끝을 당기면 돼.","opts":["늘이려면","늘리려면"],"answer":0,"tip":"15번 · 늘이다: 본디보다 더 길어지게 해요."},{"prompt":"건강을 위해 운동 시간을 1시간 더 (___).","opts":["늘리다","늘이다"],"answer":0,"tip":"15번 · 늘리다: 이전보다 수량이나 시간 등을 더 많아지게 해요."},{"prompt":"이번 여름방학에는 꼭 선생님께 편지를 (___).","opts":["부쳐야지","붙여야지"],"answer":0,"tip":"16번 · 부치다: 편지나 물건을 배달하여 보내요. 힘이 모자랄 때도 써요."},{"prompt":"우표를 편지봉투에 (___) 뒤 우체통에 넣었어요.","opts":["붙인","부친"],"answer":0,"tip":"16번 · 붙이다: 맞닿아 떨어지지 않게 해요."},{"prompt":"교회에서 하나님께 (___) 헌금으로 가난한 이웃을 돕는대.","opts":["바쳐진","받쳐진"],"answer":0,"tip":"17번 · 바치다: 신이나 웃어른에게 정중하게 드려요."},{"prompt":"상추를 씻은 후 물이 떨어지지 않게 (___) 쟁반이 필요해.","opts":["받칠","바칠"],"answer":0,"tip":"17번 · 받치다: 물건의 아래나 옆, 뒤에 다른 물체를 대요."},{"prompt":"사자가 코뿔소를 공격하다가 오히려 뿔에 (___).","opts":["받혔다","받쳤다"],"answer":0,"tip":"17번 · 받히다: 센 힘에 의해 부딪혀요."},{"prompt":"운동장에서 넘어져서 무릎을 (___).","opts":["다쳤다","닫혔다"],"answer":0,"tip":"18번 · 다치다: 부딪치거나 맞아서 몸에 상처가 생겨요."},{"prompt":"바람 때문에 문이 갑자기 (___) 깜짝 놀랐어.","opts":["닫혀서","다쳐서"],"answer":0,"tip":"18번 · 닫히다: 열린 문짝, 뚜껑, 서랍이 도로 제자리로 가 막혀요."},{"prompt":"시험이 내일로 (___).","opts":["닥쳤다","다쳤다"],"answer":0,"tip":"18번 · 닥치다: 매우 가까이 다가와요. 입을 다물 때도 써요."}];
+  var WEEK_SENTENCES = ["시끄러우면 손가락으로 귀를 막아라.","나무를 많이 심으면 공기가 맑아진다.","아빠는 바빠서 이따가 오시기로 했어.","여기에 가만히 앉아 있다가 엄마가 오시면 함께 가야지.","아빠는 매일 아침 와이셔츠를 다려 입고 출근하신다.","엄마는 주말이면 우리 가족이 먹을 한약을 달이신다.","운동회 달리기에서 열심히 달려서 2등을 했다.","오래 앉아 있었더니 다리가 저려요.","배추를 소금에 절인 후 양념을 골고루 묻혀 김치를 만듭니다.","1시간이 넘게 갈비찜을 조리고 있어요.","김치찌개가 싱거우니 오래 끓여서 물을 졸이겠구나.","밤늦도록 깨어 있으면 졸린 게 당연해.","나는 밥을 너무 느리게 먹어서 맨날 꼴찌다.","고무줄을 길게 늘이려면 양쪽 끝을 당기면 돼.","건강을 위해 운동 시간을 1시간 더 늘리다.","이번 여름방학에는 꼭 선생님께 편지를 부쳐야지.","우표를 편지봉투에 붙인 뒤 우체통에 넣었어요.","교회에서 하나님께 바쳐진 헌금으로 가난한 이웃을 돕는대.","상추를 씻은 후 물이 떨어지지 않게 받칠 쟁반이 필요해.","사자가 코뿔소를 공격하다가 오히려 뿔에 받혔다.","운동장에서 넘어져서 무릎을 다쳤다.","바람 때문에 문이 갑자기 닫혀서 깜짝 놀랐어.","시험이 내일로 닥쳤다."];
+  var WEEK_NUMBERS = [10,10,11,11,12,12,12,13,13,14,14,14,15,15,15,16,16,17,17,17,18,18,18];
   var PRESETS = [
+    { id: 'week10to18', label: '📗 이번 주 시험 · 10~18번', short: '이번 주 10~18번', sentences: WEEK_SENTENCES, quizzes: WEEK_QUIZ },
     { id: 'words',  label: '📘 헷갈리는 낱말 1~60', short: '헷갈리는 낱말',
       sentences: DICT_DEFAULT, quizzes: QUIZ_DEFAULT },
     { id: 'grade6', label: '📙 [6급] 매체를 경험해요', short: '[6급] 매체를 경험해요',
@@ -1526,6 +1531,16 @@ button{font:inherit;color:inherit;cursor:pointer}
     if (!state.dictation.sentences || !state.dictation.sentences.length) state.dictation.sentences = DICT_DEFAULT.slice();
     if (!state.dictation.quizzes || !state.dictation.quizzes.length) state.dictation.quizzes = cloneQuizzes(QUIZ_DEFAULT);
     if (!state.dictation.studied || typeof state.dictation.studied !== 'object') state.dictation.studied = {};
+    /* 새 시험 범위는 기기마다 한 번만 적용하고, 다른 진행 기록은 그대로 둬요. */
+    if (state.dictation.scopeRevision !== WEEK_SCOPE) {
+      if (state.dictation.preset !== 'custom') {
+        state.dictation.preset = 'week10to18';
+        state.dictation.sentences = WEEK_SENTENCES.slice();
+        state.dictation.quizzes = cloneQuizzes(WEEK_QUIZ);
+        state.dictation.studied = {};
+      }
+      state.dictation.scopeRevision = WEEK_SCOPE;
+    }
     state.settings.goal = parseInt(state.settings.goal, 10) || 30;
     state.settings.deadlineDay = String(state.settings.deadlineDay);
     if (!/^\d{2}:\d{2}$/.test(state.settings.morning)) state.settings.morning = '08:30';
@@ -2561,7 +2576,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     var sub = $('dictSub');
     if (sub) {
       sub.textContent = dict.mode === 'quiz'
-        ? '이번 주 맞춤법 문제 ' + quizzes.length + '개 중 ' + (quizzes.length > 10 ? 10 : quizzes.length) +
+        ? '이번 주 맞춤법 문제 ' + quizzes.length + '개 중 ' + (state.dictation.preset === 'week10to18' ? quizzes.length : Math.min(10, quizzes.length)) +
           '개씩 풀어요 · 다 풀면 칭찬 스티커 +1'
         : '낱말 ' + quizzes.length + '개 · 문장 ' + sents.length + '개를 보고 읽으며 공부해요';
     }
@@ -2623,7 +2638,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       for (var i = 0; i < quizzes.length; i++) {
         var q = quizzes[i];
         var ans = q.opts[q.answer] || q.opts[0];
-        h += listItemHtml('w', i, i + 1,
+        h += listItemHtml('w', i, state.dictation.preset === 'week10to18' ? WEEK_NUMBERS[i] + '번' : i + 1,
           filledHtml(q.prompt, ans),
           esc(q.opts[0]) + ' / ' + esc(q.opts[1]),
           esc(q.tip || ''));
@@ -2636,7 +2651,7 @@ button{font:inherit;color:inherit;cursor:pointer}
         '<span class="head-sub">소리 내어 또박또박 읽어 보세요</span></div>' +
         '<div class="dlist">';
       for (var j = 0; j < sents.length; j++) {
-        h += listItemHtml('s', j, j + 1, esc(sents[j]), '', '');
+        h += listItemHtml('s', j, state.dictation.preset === 'week10to18' ? WEEK_NUMBERS[j] + '번' : j + 1, esc(sents[j]), '', '');
       }
       h += '</div></div>';
     }
@@ -2659,7 +2674,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       j = Math.floor(Math.random() * (i + 1));
       t = pool[i]; pool[i] = pool[j]; pool[j] = t;
     }
-    pool = pool.slice(0, pool.length > 10 ? 10 : pool.length);
+    pool = pool.slice(0, state.dictation.preset === 'week10to18' ? pool.length : Math.min(10, pool.length));
     var out = [];
     for (i = 0; i < pool.length; i++) {
       var q = pool[i];
