@@ -74,6 +74,19 @@ button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1180px;margin:0 auto;padding:18px 18px 90px}
 .view{display:none;animation:fade .28s ease}
 .view.is-active{display:block}
+.talker{max-width:780px;margin:auto;text-align:center}
+.talker h2{font-size:clamp(24px,4vw,34px)}
+.talker-note{color:#8C8275;margin:8px 0 18px}
+.talker-controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+.talker-controls select,.talker-controls button{min-height:48px;border:1px solid #E9DDCA;border-radius:16px;background:#fff;padding:8px 16px}
+.talker-mic{width:112px;height:112px;border-radius:50%!important;background:#F98B8B!important;color:#fff;font-size:42px;box-shadow:0 8px 22px #f98b8b55}
+.talker-mic:disabled{opacity:.55}
+.talker-mic.listening{animation:talker-pulse 1.2s infinite}
+@keyframes talker-pulse{50%{transform:scale(1.08)}}
+.talker-status{font-weight:800;min-height:30px}
+.talker-bubbles{display:flex;flex-direction:column;gap:12px;text-align:left;min-height:120px}
+.talker-bubble{max-width:86%;padding:14px 18px;border-radius:20px;background:#E8F3FC;align-self:flex-end;font-size:18px;overflow-wrap:anywhere}
+.talker-bubble.friend{background:#FFF3D2;align-self:flex-start}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 .card{
@@ -791,6 +804,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       <button class="tab" data-action="tab" data-view="dictation"><span class="ico">🎮</span>학습게임</button>
       <button class="tab" data-action="tab" data-view="letters"><span class="ico">💌</span>편지함<span class="dot" id="letterDot" hidden></span></button>
       <button class="tab" data-action="tab" data-view="dex"><span class="ico">⭐</span>모험·도감</button>
+      <button class="tab" data-action="tab" data-view="talker"><span class="ico">🎤</span>AI 친구</button>
       <button class="tab" data-action="tab" data-view="settings"><span class="ico">⚙️</span>부모 설정</button>
     </nav>
     <button class="sound-toggle" id="soundBtn" data-action="sound" aria-label="소리 켜고 끄기" title="소리 켜고 끄기"><span id="soundIcon">🔔</span></button>
@@ -1043,6 +1057,21 @@ button{font:inherit;color:inherit;cursor:pointer}
       <button class="chip" id="dexChipOwned" data-action="dex-filter" data-filter="owned">만난 친구만</button>
     </div>
     <div class="dex-grid" id="dexGrid"></div>
+  </section>
+
+  <section class="view" id="view-talker">
+    <div class="card talker">
+      <h2>🎤 AI 친구</h2>
+      <p class="talker-note">1단계 음성 연습 화면 · AI 답변은 아직 연결되지 않았어요.</p>
+      <div class="talker-controls">
+        <label for="talkerLang">말할 언어</label>
+        <select id="talkerLang"><option value="ko-KR">한국어</option><option value="en-US">English</option></select>
+      </div>
+      <button class="talker-mic" id="talkerMic" aria-label="말하기 시작">🎤</button>
+      <p class="talker-status" id="talkerStatus" role="status" aria-live="polite">마이크를 눌러 이야기해 봐!</p>
+      <div class="talker-controls"><button id="talkerReplay" disabled>🔊 내 말 다시 듣기</button><button id="talkerClear">대화 지우기</button></div>
+      <div class="talker-bubbles" id="talkerBubbles" aria-live="polite"></div>
+    </div>
   </section>
 
   <!-- ================= SETTINGS ================= -->
@@ -3271,6 +3300,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || __local))
 }
 </script>
 <script src="features.js"></script>
+<script src="talker.js"></script>
 </body>
 </html>
 
