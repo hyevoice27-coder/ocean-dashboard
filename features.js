@@ -1,29 +1,109 @@
-/* Lesson 6: textbook definitions, pages 50–55. */
+/* Lesson 8: textbook definitions, pages 134–139. */
 (function () {
   'use strict';
   var words = [
-    ['ahead of', 'in front of', 'prep.'],
-    ['beat', 'to win against another team in a game or contest', 'v.'],
-    ['calm', 'quiet and still', 'adj.'],
-    ['chat', 'to talk with someone casually', 'v.'],
-    ['describe', 'to use words to tell someone about something', 'v.'],
-    ['disappointing', 'not being as good as one expected or wished for', 'adj.'],
-    ['entertain', 'to interest and amuse someone', 'v.'],
-    ['imagination', 'the ability to form ideas or images of things in your mind', 'n.'],
-    ['nervous', 'worried or frightened about something', 'adj.'],
-    ['notice', 'to become aware of something', 'v.'],
-    ['patient', 'able to wait and remain calm', 'adj.'],
-    ['stink', 'to be very unpleasant or bad', 'v.'],
-    ['block', 'to stop something from getting through', 'v.'],
-    ['greet', 'to welcome someone', 'v.'],
-    ['net', 'a piece of material made of string or rope that is used to catch or hold things', 'n.'],
-    ['peaceful', 'calm and quiet', 'adj.'],
-    ['season', 'a part of the year during which people do a particular activity', 'n.'],
-    ['amuse', 'to make someone laugh or smile', 'v.'],
-    ['cooperate', 'to work together', 'v.'],
-    ['interact', 'to talk to or do things with others', 'v.']
-  ];
-  var groups = [['calm', 'peaceful'], ['amuse', 'entertain'], ['chat', 'interact', 'cooperate', 'greet']];
+  [
+    "announce",
+    "to tell people about something",
+    "v."
+  ],
+  [
+    "capital",
+    "the most important city of a region or country, usually where the main government buildings are located",
+    "n."
+  ],
+  [
+    "chime",
+    "to make a ringing sound",
+    "v."
+  ],
+  [
+    "explore",
+    "to travel over or through a place to learn more about it or to find something",
+    "v."
+  ],
+  [
+    "famous",
+    "known by many people",
+    "adj."
+  ],
+  [
+    "history",
+    "past events (of a person, place, country, etc.)",
+    "n."
+  ],
+  [
+    "independence",
+    "freedom from outside control",
+    "n."
+  ],
+  [
+    "memorable",
+    "worth remembering",
+    "adj."
+  ],
+  [
+    "order",
+    "the state in which people follow the rules or laws",
+    "n."
+  ],
+  [
+    "public",
+    "relating to all or most people; able to be used by anyone",
+    "adj."
+  ],
+  [
+    "recently",
+    "not long ago",
+    "adv."
+  ],
+  [
+    "statement",
+    "a written or spoken message",
+    "n."
+  ],
+  [
+    "free",
+    "not under the rule or control of another",
+    "adj."
+  ],
+  [
+    "finally",
+    "after everything else",
+    "adv."
+  ],
+  [
+    "opinion",
+    "what someone thinks about something",
+    "n."
+  ],
+  [
+    "postcard",
+    "a printed card that has a picture on one side and is used to send a short message through the mail",
+    "n."
+  ],
+  [
+    "rule",
+    "a direction that tells you what is or is not allowed",
+    "n."
+  ],
+  [
+    "colony",
+    "an area of land that belongs to or is under the control of a distant country",
+    "n."
+  ],
+  [
+    "constitution",
+    "the written record of the basic laws of a country",
+    "n."
+  ],
+  [
+    "elect",
+    "to choose someone for a position by voting",
+    "v."
+  ]
+];
+  var groups = [['announce', 'statement'], ['order', 'rule', 'constitution']];
   function shuffle(a) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -55,7 +135,7 @@
   }
   function study() {
     body.replaceChildren();
-    body.append(el('p', 'Lesson 6 · 20개 단어 · 영어 뜻을 읽고 단어를 골라요.', 'english-note'));
+    body.append(el('p', 'Lesson 8 · 20개 단어 · 영어 뜻을 읽고 단어를 골라요.', 'english-note'));
     body.append(btn('퀴즈 시작 · 20문제', function () { start(words); }, 'btn primary big'));
     var list = el('div', '', 'vocab-list');
     words.forEach(function (w) {
